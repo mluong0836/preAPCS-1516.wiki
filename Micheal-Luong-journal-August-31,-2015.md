@@ -1,0 +1,5 @@
+1. Hazing is the act of oppressing others. Some examples of hazing would be ostracizing others, verbal and nonverbal abuse, and endangering the physical and mental health of an individual. In addition, hazing is extremely bad because it causes others to feel left out, lonely, and very depressed. It can also lead to other serious consequences, like suicide and dropping out of school; therefore, affecting a student's future.
+
+2.  Yes, hazing or bullying can happen during computer science classes. Hazing can occur in this class because with access to powerful computers, there is no limit to cyberbullying. Also, hazing occurs because it makes the student that is performing this action feel good about himself or herself because it makes us feel more powerful.  
+
+3. The Dunning-Kruger effect is the cognitive bias in which it leads to poor decision making, thus leading into the wrong conclusions because of the unwillingness to realize their mistakes. This can lead to negative impacts in computer science because if we believe that we are right, we will make errors when we code.  
