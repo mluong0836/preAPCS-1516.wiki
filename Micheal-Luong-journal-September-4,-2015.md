@@ -1,0 +1,2 @@
+1. An algorithmic art that I might make today would be a design that would have red, green, blue, and yellow  
+swirls that seem to take the shape of a flower. This would be an intricate design because the colors would somehow blend in a way that would make the image of the rose look pleasing. So, it is like getting a simple image and blend it with multiple colors and designs to make the original image now complex and intricate. 
