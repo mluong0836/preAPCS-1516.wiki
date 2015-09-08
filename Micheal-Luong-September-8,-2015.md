@@ -1,0 +1,5 @@
+1. A version control system is a repository of files often for the source code of computer programs. A version control system tracks down who made changes to the source, why they made it, and references to problems fixed or any enhancements created. In addition, a version control is able to track files that were changed.
+
+2. A version control is important because it has the ability to track any changes and reverse the changes that was made. Therefore, version control system is good for any form of distribution development. 
+
+3. We will use the version control in class because it will help us track down our mistakes easier and more efficient. For example, if you accidentally change something in the source, feedback will be provided and tell you where you changed the source and enables you to reverse those changes right away.   
